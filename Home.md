@@ -1,1 +1,1 @@
-Welcome to the docs wiki!
+Na této stránce najdete návody a dokumentaci k aplikaci Domeček.online.
